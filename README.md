@@ -223,3 +223,8 @@ The `mtype` field is used to distinguish logical message directions:
 * `/list` command to list active rooms
 * `/who` command to list users in the current room
 * `/switch` command to change rooms without leaving explicitly
+---
+
+## License
+
+MIT, see [LICENSE](LICENSE).
